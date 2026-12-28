@@ -1,0 +1,1 @@
+{"kind":"workbench","ref":"nyo-betis","title":"Betis","spec":{"units":"cm","fields":[{"cells":40,"tint":"#fcfcfc","terms":[{"op":"add","shape":{"kind":"roundCone","a":[0,0,0],"b":[0,-1,-38],"ra":6.7,"rb":5}}]},{"cells":36,"tint":"#2a2622","terms":[{"op":"add","shape":{"kind":"roundCone","a":[0,-4,-43.5],"b":[0,11,-44.2],"ra":4.6,"rb":3.6}}]}]}}

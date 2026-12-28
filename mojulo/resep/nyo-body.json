@@ -1,0 +1,1037 @@
+{
+  "format": "mojulo-recipe-v1",
+  "written_by": "3.3.0",
+  "ref": "nyo-body",
+  "title": "Bodi motor matic Nyoputtt",
+  "minted_version": "3.3.0",
+  "manifest": {
+    "kind": "workbench",
+    "units": "cm",
+    "fields": [
+      {
+        "cells": 63,
+        "tint": "#ece8f2",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                -32,
+                57
+              ],
+              "radii": [
+                17.5,
+                40,
+                20
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                -68,
+                71
+              ],
+              "radii": [
+                12.5,
+                30,
+                10.5
+              ]
+            },
+            "blend": 9
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                -6,
+                49
+              ],
+              "radii": [
+                15.5,
+                22,
+                17
+              ]
+            },
+            "blend": 8
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "lathe",
+              "axisFrom": [
+                -30,
+                -62,
+                29
+              ],
+              "axisTo": [
+                30,
+                -62,
+                29
+              ],
+              "profile": [
+                {
+                  "t": 0,
+                  "radius": 34.5
+                },
+                {
+                  "t": 1,
+                  "radius": 34.5
+                }
+              ]
+            },
+            "blend": 2
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                -36,
+                84.5
+              ],
+              "size": [
+                60,
+                110,
+                14
+              ],
+              "round": 3
+            },
+            "blend": 1.5
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                20,
+                -20,
+                52
+              ],
+              "b": [
+                18.5,
+                -62,
+                62
+              ],
+              "ra": 3.4,
+              "rb": 2.2
+            },
+            "blend": 2
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -20,
+                -20,
+                52
+              ],
+              "b": [
+                -18.5,
+                -62,
+                62
+              ],
+              "ra": 3.4,
+              "rb": 2.2
+            },
+            "blend": 2
+          }
+        ]
+      },
+      {
+        "cells": 69,
+        "tint": "#6a35a3",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                12.6,
+                -50,
+                67.5
+              ],
+              "radii": [
+                5.2,
+                36,
+                3.8
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                -12.6,
+                -50,
+                67.5
+              ],
+              "radii": [
+                5.2,
+                36,
+                3.8
+              ]
+            }
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "lathe",
+              "axisFrom": [
+                -30,
+                -62,
+                29
+              ],
+              "axisTo": [
+                30,
+                -62,
+                29
+              ],
+              "profile": [
+                {
+                  "t": 0,
+                  "radius": 34.5
+                },
+                {
+                  "t": 1,
+                  "radius": 34.5
+                }
+              ]
+            },
+            "blend": 2
+          }
+        ]
+      },
+      {
+        "cells": 104,
+        "tint": "#ece8f2",
+        "terms": [
+          {
+            "op": "transform",
+            "rotate": [
+              15,
+              0,
+              0
+            ],
+            "translate": [
+              0,
+              40,
+              62
+            ],
+            "terms": [
+              {
+                "op": "add",
+                "shape": {
+                  "kind": "extrude",
+                  "axisFrom": [
+                    0,
+                    -9,
+                    0
+                  ],
+                  "axisTo": [
+                    0,
+                    9,
+                    0
+                  ],
+                  "profile": {
+                    "points": [
+                      [
+                        -13,
+                        37
+                      ],
+                      [
+                        13,
+                        37
+                      ],
+                      [
+                        19.5,
+                        25
+                      ],
+                      [
+                        20,
+                        12
+                      ],
+                      [
+                        15.5,
+                        -8
+                      ],
+                      [
+                        13.5,
+                        -28
+                      ],
+                      [
+                        -13.5,
+                        -28
+                      ],
+                      [
+                        -15.5,
+                        -8
+                      ],
+                      [
+                        -20,
+                        12
+                      ],
+                      [
+                        -19.5,
+                        25
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "op": "intersect",
+                "shape": {
+                  "kind": "ellipsoid",
+                  "center": [
+                    0,
+                    -14,
+                    6
+                  ],
+                  "radii": [
+                    30,
+                    24,
+                    62
+                  ]
+                }
+              },
+              {
+                "op": "add",
+                "shape": {
+                  "kind": "roundCone",
+                  "a": [
+                    0,
+                    6,
+                    24
+                  ],
+                  "b": [
+                    0,
+                    9,
+                    -16
+                  ],
+                  "ra": 6.5,
+                  "rb": 4.5
+                },
+                "blend": 9
+              },
+              {
+                "op": "subtract",
+                "shape": {
+                  "kind": "ellipsoid",
+                  "center": [
+                    0,
+                    -22,
+                    4
+                  ],
+                  "radii": [
+                    27,
+                    25,
+                    60
+                  ]
+                },
+                "blend": 1
+              }
+            ],
+            "combine": "add"
+          }
+        ]
+      },
+      {
+        "cells": 57,
+        "tint": "#6a35a3",
+        "terms": [
+          {
+            "op": "transform",
+            "rotate": [
+              15,
+              0,
+              0
+            ],
+            "translate": [
+              0,
+              40,
+              62
+            ],
+            "terms": [
+              {
+                "op": "add",
+                "shape": {
+                  "kind": "roundCone",
+                  "a": [
+                    9,
+                    8.4,
+                    21
+                  ],
+                  "b": [
+                    5.5,
+                    9.2,
+                    -18
+                  ],
+                  "ra": 2.6,
+                  "rb": 1.6
+                }
+              },
+              {
+                "op": "add",
+                "shape": {
+                  "kind": "roundCone",
+                  "a": [
+                    -9,
+                    8.4,
+                    21
+                  ],
+                  "b": [
+                    -5.5,
+                    9.2,
+                    -18
+                  ],
+                  "ra": 2.6,
+                  "rb": 1.6
+                }
+              }
+            ],
+            "combine": "add"
+          }
+        ]
+      },
+      {
+        "cells": 57,
+        "tint": "#26242c",
+        "terms": [
+          {
+            "op": "transform",
+            "rotate": [
+              15,
+              0,
+              0
+            ],
+            "translate": [
+              0,
+              40,
+              62
+            ],
+            "terms": [
+              {
+                "op": "add",
+                "shape": {
+                  "kind": "extrude",
+                  "axisFrom": [
+                    0,
+                    -7,
+                    0
+                  ],
+                  "axisTo": [
+                    0,
+                    3,
+                    0
+                  ],
+                  "profile": {
+                    "points": [
+                      [
+                        -11.700000000000001,
+                        33.300000000000004
+                      ],
+                      [
+                        11.700000000000001,
+                        33.300000000000004
+                      ],
+                      [
+                        17.55,
+                        22.5
+                      ],
+                      [
+                        18,
+                        10.8
+                      ],
+                      [
+                        13.950000000000001,
+                        -7.2
+                      ],
+                      [
+                        12.15,
+                        -25.2
+                      ],
+                      [
+                        -12.15,
+                        -25.2
+                      ],
+                      [
+                        -13.950000000000001,
+                        -7.2
+                      ],
+                      [
+                        -18,
+                        10.8
+                      ],
+                      [
+                        -17.55,
+                        22.5
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "op": "intersect",
+                "shape": {
+                  "kind": "ellipsoid",
+                  "center": [
+                    0,
+                    -16,
+                    4
+                  ],
+                  "radii": [
+                    27,
+                    21,
+                    60
+                  ]
+                }
+              }
+            ],
+            "combine": "add"
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                14,
+                34.5
+              ],
+              "size": [
+                31,
+                50,
+                7
+              ],
+              "round": 3
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                -8,
+                38
+              ],
+              "size": [
+                28,
+                26,
+                18
+              ],
+              "round": 5
+            },
+            "blend": 4
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                13,
+                41.5
+              ],
+              "size": [
+                23,
+                34,
+                6
+              ],
+              "round": 1.5
+            },
+            "blend": 1
+          }
+        ]
+      },
+      {
+        "cells": 34,
+        "tint": "#fff4d0",
+        "terms": [
+          {
+            "op": "transform",
+            "rotate": [
+              15,
+              0,
+              0
+            ],
+            "translate": [
+              0,
+              40,
+              62
+            ],
+            "terms": [
+              {
+                "op": "add",
+                "shape": {
+                  "kind": "roundCone",
+                  "a": [
+                    13.5,
+                    6.4,
+                    22
+                  ],
+                  "b": [
+                    10.8,
+                    7.4,
+                    8
+                  ],
+                  "ra": 1.6,
+                  "rb": 0.9
+                }
+              },
+              {
+                "op": "add",
+                "shape": {
+                  "kind": "roundCone",
+                  "a": [
+                    -13.5,
+                    6.4,
+                    22
+                  ],
+                  "b": [
+                    -10.8,
+                    7.4,
+                    8
+                  ],
+                  "ra": 1.6,
+                  "rb": 0.9
+                }
+              }
+            ],
+            "combine": "add"
+          }
+        ]
+      },
+      {
+        "cells": 69,
+        "tint": "#1f1d24",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                -22,
+                78
+              ],
+              "size": [
+                27,
+                40,
+                9
+              ],
+              "round": 4
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                -56,
+                82
+              ],
+              "size": [
+                23,
+                40,
+                8
+              ],
+              "round": 3.5
+            },
+            "blend": 6
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                -2,
+                77
+              ],
+              "radii": [
+                10,
+                11,
+                5
+              ]
+            },
+            "blend": 5
+          }
+        ]
+      },
+      {
+        "cells": 64,
+        "tint": "#26242c",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                -9,
+                -40,
+                31
+              ],
+              "size": [
+                11,
+                52,
+                15
+              ],
+              "round": 6
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "lathe",
+              "axisFrom": [
+                -15,
+                -62,
+                29
+              ],
+              "axisTo": [
+                -3,
+                -62,
+                29
+              ],
+              "profile": [
+                {
+                  "t": 0,
+                  "radius": 10
+                },
+                {
+                  "t": 1,
+                  "radius": 10
+                }
+              ]
+            },
+            "blend": 3
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                1,
+                -18,
+                33
+              ],
+              "size": [
+                18,
+                24,
+                15
+              ],
+              "round": 5
+            },
+            "blend": 3
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -9,
+                -62,
+                30
+              ],
+              "b": [
+                -9,
+                -66,
+                58
+              ],
+              "ra": 3,
+              "rb": 2.4
+            },
+            "blend": 2
+          }
+        ]
+      },
+      {
+        "cells": 57,
+        "tint": "#3b3942",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                15,
+                -24,
+                27
+              ],
+              "b": [
+                16.5,
+                -78,
+                36
+              ],
+              "ra": 3.4,
+              "rb": 7
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                16.5,
+                -72,
+                35
+              ],
+              "radii": [
+                6.6,
+                13,
+                7
+              ]
+            },
+            "blend": 3
+          }
+        ]
+      },
+      {
+        "cells": 46,
+        "tint": "#b9bcc4",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                21,
+                -62,
+                34
+              ],
+              "radii": [
+                2.6,
+                17,
+                4.6
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "cells": 34,
+        "tint": "#b9bcc4",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "capsule",
+              "a": [
+                10,
+                -62,
+                31
+              ],
+              "b": [
+                10,
+                -56,
+                60
+              ],
+              "radius": 2.6
+            }
+          }
+        ]
+      },
+      {
+        "cells": 40,
+        "tint": "#ff2a1f",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                -91,
+                72
+              ],
+              "radii": [
+                9,
+                6,
+                4.2
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "cells": 28,
+        "tint": "#ff9a1a",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                13.5,
+                -88,
+                69
+              ],
+              "radii": [
+                3.6,
+                4,
+                2.4
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                -13.5,
+                -88,
+                69
+              ],
+              "radii": [
+                3.6,
+                4,
+                2.4
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "cells": 51,
+        "tint": "#26242c",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                -91,
+                60
+              ],
+              "size": [
+                15,
+                4,
+                18
+              ],
+              "round": 2
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                -95,
+                47
+              ],
+              "size": [
+                17,
+                2.6,
+                22
+              ],
+              "round": 1.2
+            },
+            "blend": 3
+          }
+        ]
+      },
+      {
+        "cells": 46,
+        "tint": "#26242c",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "capsule",
+              "a": [
+                -14,
+                -84,
+                80
+              ],
+              "b": [
+                14,
+                -84,
+                80
+              ],
+              "radius": 1.5
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "capsule",
+              "a": [
+                13,
+                -84,
+                80
+              ],
+              "b": [
+                12,
+                -48,
+                81
+              ],
+              "radius": 1.5
+            },
+            "blend": 1
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "capsule",
+              "a": [
+                -13,
+                -84,
+                80
+              ],
+              "b": [
+                -12,
+                -48,
+                81
+              ],
+              "radius": 1.5
+            },
+            "blend": 1
+          }
+        ]
+      },
+      {
+        "cells": 28,
+        "tint": "#26242c",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "capsule",
+              "a": [
+                0,
+                24,
+                95
+              ],
+              "b": [
+                0,
+                42,
+                66
+              ],
+              "radius": 4
+            }
+          }
+        ]
+      }
+    ],
+    "ledger": {
+      "recipe_bytes": 5470,
+      "faces": 39798,
+      "closed": true
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "format": "mojulo-recipe-v1",
+  "written_by": "3.3.0",
+  "ref": "nyo-kursi",
+  "title": "Kursi plastik",
+  "minted_version": "3.3.0",
+  "manifest": {
+    "kind": "workbench",
+    "lathes": [
+      {
+        "axisFrom": {
+          "x": 0,
+          "y": 0,
+          "z": 38
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 0,
+          "z": 43
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 15
+          },
+          {
+            "t": 1,
+            "radius": 14
+          }
+        ],
+        "tint": "#2f62c4",
+        "samples": 14,
+        "crossSections": 4
+      }
+    ],
+    "sweeps": [
+      {
+        "path": [
+          [
+            10,
+            10,
+            40
+          ],
+          [
+            15,
+            15,
+            1
+          ]
+        ],
+        "radius": 1.6,
+        "sides": 6,
+        "tint": "#2f62c4"
+      },
+      {
+        "path": [
+          [
+            10,
+            -10,
+            40
+          ],
+          [
+            15,
+            -15,
+            1
+          ]
+        ],
+        "radius": 1.6,
+        "sides": 6,
+        "tint": "#2f62c4"
+      },
+      {
+        "path": [
+          [
+            -10,
+            10,
+            40
+          ],
+          [
+            -15,
+            15,
+            1
+          ]
+        ],
+        "radius": 1.6,
+        "sides": 6,
+        "tint": "#2f62c4"
+      },
+      {
+        "path": [
+          [
+            -10,
+            -10,
+            40
+          ],
+          [
+            -15,
+            -15,
+            1
+          ]
+        ],
+        "radius": 1.6,
+        "sides": 6,
+        "tint": "#2f62c4"
+      }
+    ],
+    "units": "cm",
+    "title": "Kursi plastik",
+    "ledger": {
+      "recipe_bytes": 539,
+      "faces": 156,
+      "closed": true
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "format": "mojulo-recipe-v1",
+  "written_by": "3.3.0",
+  "ref": "nyo-orang2",
+  "title": "Pejalan kaki berkerudung",
+  "minted_version": "3.3.0",
+  "manifest": {
+    "kind": "workbench",
+    "fields": [
+      {
+        "cells": 64,
+        "tint": "#c75f86",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                0,
+                124
+              ],
+              "radii": [
+                18,
+                11,
+                24
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                0,
+                102
+              ],
+              "radii": [
+                16,
+                11,
+                14
+              ]
+            },
+            "blend": 6
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                17,
+                0,
+                138
+              ],
+              "b": [
+                23,
+                -2,
+                112
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -17,
+                0,
+                138
+              ],
+              "b": [
+                -23,
+                -2,
+                112
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                23,
+                -2,
+                112
+              ],
+              "b": [
+                22,
+                9,
+                92
+              ],
+              "ra": 5,
+              "rb": 4
+            },
+            "blend": 2
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -23,
+                -2,
+                112
+              ],
+              "b": [
+                -22,
+                9,
+                92
+              ],
+              "ra": 5,
+              "rb": 4
+            },
+            "blend": 2
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                0,
+                0,
+                100
+              ],
+              "b": [
+                0,
+                0,
+                48
+              ],
+              "ra": 15,
+              "rb": 21
+            },
+            "blend": 8
+          }
+        ]
+      },
+      {
+        "cells": 64,
+        "tint": "#5b3f58",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                8,
+                0,
+                92
+              ],
+              "b": [
+                9.5,
+                1,
+                50
+              ],
+              "ra": 9,
+              "rb": 6.6
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -8,
+                0,
+                92
+              ],
+              "b": [
+                -9.5,
+                1,
+                50
+              ],
+              "ra": 9,
+              "rb": 6.6
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                9.5,
+                1,
+                50
+              ],
+              "b": [
+                10,
+                -1,
+                11
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 2
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -9.5,
+                1,
+                50
+              ],
+              "b": [
+                -10,
+                -1,
+                11
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 2
+          }
+        ]
+      },
+      {
+        "cells": 48,
+        "tint": "#a56a45",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "capsule",
+              "a": [
+                0,
+                0,
+                142
+              ],
+              "b": [
+                0,
+                1,
+                154
+              ],
+              "radius": 5.4
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                2,
+                164
+              ],
+              "radii": [
+                8.6,
+                9.6,
+                11.4
+              ]
+            },
+            "blend": 3
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                22,
+                11,
+                88
+              ],
+              "radii": [
+                4,
+                4.4,
+                5.4
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                -22,
+                11,
+                88
+              ],
+              "radii": [
+                4,
+                4.4,
+                5.4
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "cells": 56,
+        "tint": "#e6b7c8",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                -1,
+                165
+              ],
+              "radii": [
+                11.6,
+                12.6,
+                13.6
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                0,
+                -2,
+                154
+              ],
+              "b": [
+                0,
+                0,
+                138
+              ],
+              "ra": 11,
+              "rb": 18
+            },
+            "blend": 7
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                13,
+                163
+              ],
+              "radii": [
+                7,
+                9,
+                9.4
+              ]
+            },
+            "blend": 1
+          }
+        ]
+      },
+      {
+        "cells": 40,
+        "tint": "#2a2622",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                10,
+                -3,
+                4.6
+              ],
+              "b": [
+                11,
+                13,
+                3.8
+              ],
+              "ra": 4.6,
+              "rb": 3.6
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -10,
+                -3,
+                4.6
+              ],
+              "b": [
+                -11,
+                13,
+                3.8
+              ],
+              "ra": 4.6,
+              "rb": 3.6
+            }
+          }
+        ]
+      }
+    ],
+    "units": "cm",
+    "title": "Pejalan kaki berkerudung",
+    "ledger": {
+      "recipe_bytes": 2135,
+      "faces": 14030,
+      "closed": true
+    }
+  }
+}

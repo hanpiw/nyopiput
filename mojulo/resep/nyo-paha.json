@@ -1,0 +1,1 @@
+{"kind":"workbench","ref":"nyo-paha","title":"Paha","spec":{"units":"cm","fields":[{"cells":40,"tint":"#fcfcfc","terms":[{"op":"add","shape":{"kind":"roundCone","a":[0,0,0],"b":[0,0,-42],"ra":9,"rb":6.8}}]}]}}

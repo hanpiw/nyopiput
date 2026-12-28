@@ -1,0 +1,148 @@
+{
+  "format": "mojulo-recipe-v1",
+  "written_by": "3.3.0",
+  "ref": "nyo-lampu",
+  "title": "Lampu jalan",
+  "minted_version": "3.3.0",
+  "manifest": {
+    "kind": "workbench",
+    "lathes": [
+      {
+        "axisFrom": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 0,
+          "z": 60
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 17
+          },
+          {
+            "t": 0.5,
+            "radius": 12
+          },
+          {
+            "t": 1,
+            "radius": 8
+          }
+        ],
+        "tint": "#3a4a44",
+        "samples": 10,
+        "crossSections": 6
+      }
+    ],
+    "extrudes": [
+      {
+        "profile": {
+          "rect": {
+            "w": 26,
+            "h": 62,
+            "r": 4
+          }
+        },
+        "axisFrom": {
+          "x": 0,
+          "y": 172,
+          "z": 701
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 172,
+          "z": 711
+        },
+        "tint": "#3a4a44",
+        "cornerSamples": 3
+      },
+      {
+        "profile": {
+          "rect": {
+            "w": 20,
+            "h": 52,
+            "r": 3
+          }
+        },
+        "axisFrom": {
+          "x": 0,
+          "y": 172,
+          "z": 698.5
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 172,
+          "z": 701.5
+        },
+        "tint": "#ffdf9e",
+        "cornerSamples": 3
+      }
+    ],
+    "sweeps": [
+      {
+        "path": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            560
+          ],
+          [
+            0,
+            14,
+            640
+          ],
+          [
+            0,
+            60,
+            690
+          ],
+          [
+            0,
+            150,
+            706
+          ]
+        ],
+        "radius": 6,
+        "sides": 8,
+        "tint": "#3a4a44"
+      },
+      {
+        "path": [
+          [
+            0,
+            2,
+            470
+          ],
+          [
+            0,
+            60,
+            500
+          ],
+          [
+            0,
+            72,
+            560
+          ]
+        ],
+        "radius": 2.2,
+        "sides": 6,
+        "tint": "#3a4a44"
+      }
+    ],
+    "units": "cm",
+    "title": "Lampu jalan",
+    "ledger": {
+      "recipe_bytes": 754,
+      "faces": 224,
+      "closed": true
+    }
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "format": "mojulo-recipe-v1",
+  "written_by": "3.3.0",
+  "ref": "nyo-gerobak",
+  "title": "Gerobak kaki lima",
+  "minted_version": "3.3.0",
+  "manifest": {
+    "kind": "workbench",
+    "lathes": [
+      {
+        "axisFrom": {
+          "x": 78,
+          "y": 0,
+          "z": 32
+        },
+        "axisTo": {
+          "x": 83,
+          "y": 0,
+          "z": 32
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 31
+          },
+          {
+            "t": 1,
+            "radius": 31
+          }
+        ],
+        "tint": "#17161a",
+        "samples": 24,
+        "crossSections": 4
+      },
+      {
+        "axisFrom": {
+          "x": -78,
+          "y": 0,
+          "z": 32
+        },
+        "axisTo": {
+          "x": -83,
+          "y": 0,
+          "z": 32
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 31
+          },
+          {
+            "t": 1,
+            "radius": 31
+          }
+        ],
+        "tint": "#17161a",
+        "samples": 24,
+        "crossSections": 4
+      },
+      {
+        "axisFrom": {
+          "x": 77,
+          "y": 0,
+          "z": 32
+        },
+        "axisTo": {
+          "x": 84.5,
+          "y": 0,
+          "z": 32
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 20
+          },
+          {
+            "t": 1,
+            "radius": 20
+          }
+        ],
+        "tint": "#c3c6cc",
+        "samples": 16,
+        "crossSections": 4
+      },
+      {
+        "axisFrom": {
+          "x": -77,
+          "y": 0,
+          "z": 32
+        },
+        "axisTo": {
+          "x": -84.5,
+          "y": 0,
+          "z": 32
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 20
+          },
+          {
+            "t": 1,
+            "radius": 20
+          }
+        ],
+        "tint": "#c3c6cc",
+        "samples": 16,
+        "crossSections": 4
+      },
+      {
+        "axisFrom": {
+          "x": 0,
+          "y": -10,
+          "z": 226
+        },
+        "axisTo": {
+          "x": 0,
+          "y": -10,
+          "z": 262
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 118
+          },
+          {
+            "t": 0.12,
+            "radius": 112
+          },
+          {
+            "t": 0.6,
+            "radius": 62
+          },
+          {
+            "t": 1,
+            "radius": 3
+          }
+        ],
+        "tint": "#e9e2cf",
+        "samples": 8,
+        "crossSections": 8
+      },
+      {
+        "axisFrom": {
+          "x": 0,
+          "y": -10,
+          "z": 100
+        },
+        "axisTo": {
+          "x": 0,
+          "y": -10,
+          "z": 262
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 2.4
+          },
+          {
+            "t": 1,
+            "radius": 2.4
+          }
+        ],
+        "tint": "#c3c6cc",
+        "samples": 8,
+        "crossSections": 4
+      },
+      {
+        "axisFrom": {
+          "x": -30,
+          "y": 10,
+          "z": 97
+        },
+        "axisTo": {
+          "x": -30,
+          "y": 10,
+          "z": 122
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 17
+          },
+          {
+            "t": 0.8,
+            "radius": 19
+          },
+          {
+            "t": 1,
+            "radius": 16
+          }
+        ],
+        "tint": "#c3c6cc",
+        "samples": 18,
+        "crossSections": 6
+      },
+      {
+        "axisFrom": {
+          "x": 18,
+          "y": 8,
+          "z": 97
+        },
+        "axisTo": {
+          "x": 18,
+          "y": 8,
+          "z": 112
+        },
+        "profile": [
+          {
+            "t": 0,
+            "radius": 12
+          },
+          {
+            "t": 1,
+            "radius": 14
+          }
+        ],
+        "tint": "#c98a3a",
+        "samples": 16,
+        "crossSections": 4
+      }
+    ],
+    "extrudes": [
+      {
+        "profile": {
+          "rect": {
+            "w": 150,
+            "h": 70,
+            "r": 3
+          }
+        },
+        "axisFrom": {
+          "x": 0,
+          "y": 0,
+          "z": 47
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 0,
+          "z": 93
+        },
+        "tint": "#2c7a52",
+        "cornerSamples": 3
+      },
+      {
+        "profile": {
+          "rect": {
+            "w": 160,
+            "h": 82,
+            "r": 2
+          }
+        },
+        "axisFrom": {
+          "x": 0,
+          "y": 0,
+          "z": 92.5
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 0,
+          "z": 97.5
+        },
+        "tint": "#b98a55",
+        "cornerSamples": 3
+      },
+      {
+        "profile": {
+          "rect": {
+            "w": 4,
+            "h": 60
+          }
+        },
+        "axisFrom": {
+          "x": 68,
+          "y": 0,
+          "z": 97
+        },
+        "axisTo": {
+          "x": 68,
+          "y": 0,
+          "z": 173
+        },
+        "tint": "#f3ead2",
+        "cornerSamples": 3
+      },
+      {
+        "profile": {
+          "rect": {
+            "w": 4,
+            "h": 60
+          }
+        },
+        "axisFrom": {
+          "x": -68,
+          "y": 0,
+          "z": 97
+        },
+        "axisTo": {
+          "x": -68,
+          "y": 0,
+          "z": 173
+        },
+        "tint": "#f3ead2",
+        "cornerSamples": 3
+      },
+      {
+        "profile": {
+          "rect": {
+            "w": 156,
+            "h": 78,
+            "r": 3
+          }
+        },
+        "axisFrom": {
+          "x": 0,
+          "y": 0,
+          "z": 172
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 0,
+          "z": 180
+        },
+        "tint": "#d8402f",
+        "cornerSamples": 3
+      },
+      {
+        "profile": {
+          "rect": {
+            "w": 130,
+            "h": 2
+          }
+        },
+        "axisFrom": {
+          "x": 0,
+          "y": 26,
+          "z": 98
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 26,
+          "z": 138
+        },
+        "tint": "#ffe3a0",
+        "cornerSamples": 3
+      },
+      {
+        "profile": {
+          "rect": {
+            "w": 120,
+            "h": 3,
+            "r": 2
+          }
+        },
+        "axisFrom": {
+          "x": 0,
+          "y": 37,
+          "z": 59
+        },
+        "axisTo": {
+          "x": 0,
+          "y": 37,
+          "z": 85
+        },
+        "tint": "#f3ead2",
+        "cornerSamples": 3
+      }
+    ],
+    "sweeps": [
+      {
+        "path": [
+          [
+            40,
+            -30,
+            60
+          ],
+          [
+            40,
+            -88,
+            66
+          ]
+        ],
+        "radius": 2.2,
+        "sides": 8,
+        "tint": "#8a5a34"
+      },
+      {
+        "path": [
+          [
+            -40,
+            -30,
+            60
+          ],
+          [
+            -40,
+            -88,
+            66
+          ]
+        ],
+        "radius": 2.2,
+        "sides": 8,
+        "tint": "#8a5a34"
+      },
+      {
+        "path": [
+          [
+            60,
+            30,
+            48
+          ],
+          [
+            60,
+            30,
+            1
+          ]
+        ],
+        "radius": 2.4,
+        "sides": 8,
+        "tint": "#8a5a34"
+      },
+      {
+        "path": [
+          [
+            -60,
+            30,
+            48
+          ],
+          [
+            -60,
+            30,
+            1
+          ]
+        ],
+        "radius": 2.4,
+        "sides": 8,
+        "tint": "#8a5a34"
+      },
+      {
+        "path": [
+          [
+            0,
+            14,
+            172
+          ],
+          [
+            0,
+            14,
+            160
+          ]
+        ],
+        "radius": 1,
+        "sides": 8,
+        "tint": "#232128"
+      }
+    ],
+    "fields": [
+      {
+        "cells": 32,
+        "tint": "#ffd98a",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                14,
+                153
+              ],
+              "radii": [
+                7,
+                7,
+                8
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "units": "cm",
+    "title": "Gerobak kaki lima",
+    "ledger": {
+      "recipe_bytes": 2994,
+      "faces": 4360,
+      "closed": true
+    }
+  }
+}

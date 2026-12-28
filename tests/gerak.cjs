@@ -1,0 +1,18 @@
+// Gambar saat motor melaju: node tests/gerak.cjs <peta.json> <folder> <pc|hp> <jam,jam,...> <lampuN> <grafik> [km/jam] [jalan 0|1|2] [detik]
+const { chromium } = require(process.env.PLAYWRIGHT || 'playwright'); const http = require('http'), fs = require('fs'), path = require('path');
+const [mapFile, out, alat, jam, tempat, grafik = 'normal', kmh = 50, jalan = 2, detik = 2] = process.argv.slice(2), root = path.join(__dirname, '..'); fs.mkdirSync(out, { recursive: true });
+const type = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
+const srv = http.createServer((q, s) => { const u = q.url.split('?')[0], f = u === '/data/bogor.json' ? path.resolve(mapFile) : path.join(root, 'game', u === '/' ? 'index.html' : u); if (!fs.existsSync(f)) return s.writeHead(404).end(); s.writeHead(200, { 'content-type': type[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(s); }).listen(0);
+(async () => {
+  const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); let bad = 0;
+  const p = await b.newPage(alat === 'pc' ? { viewport: { width: 1280, height: 720 } } : { viewport: { width: 844, height: 390 }, hasTouch: true, isMobile: true, deviceScaleFactor: grafik ? 2 : 1 }); p.on('pageerror', e => { bad++; console.log('ERR', e.stack.slice(0, 500)); }); p.on('console', m => m.type() === 'error' && !/ERR_FAILED|Failed to load/.test(m.text()) && (bad++, console.log(m.text().slice(0, 600))));
+  await p.route(/^https:/, r => { const m = r.request().url().match(/npm\/(three|earcut)@[^/]+\/(.*)/); return m ? r.fulfill({ path: path.join(root, 'node_modules', m[1], m[2]), contentType: 'text/javascript' }) : r.abort(); });
+  await p.goto(`http://localhost:${srv.address().port}/`); await p.waitForFunction(() => window.nyopiput, null, { timeout: 90000 }); await p.evaluate(() => nyopiput.stop()); await p.click('#go'); await p.evaluate(g => { nyopiput.phone.show(false); nyopiput.setel.set('grafik', g[0]); nyopiput.setel.set('jalan', g[1]); }, [grafik, +jalan]);
+  for (const h of jam.split(',')) {
+    await p.evaluate(h => { const [H, M] = h.split('.').map(Number); nyopiput.jam(H * 60 + (M || 0)); }, h); await p.waitForFunction(() => nyopiput.sky.lengkap && nyopiput.fotoSiap, null, { timeout: 20000 });
+    const r = await p.evaluate(([t, v, d]) => { const n = nyopiput, A = n.signals.list[+t.slice(5)], o = A.both ? A.w * .22 : 0, R = n.rider; R.place(A.x - A.ux * 90, A.z - A.uz * 90); R.heading = A.h; R.pos.x = A.x - A.ux * 90 + A.uz * o; R.pos.z = A.z - A.uz * 90 - A.ux * o; n.lalin.cars.length = n.lalin.men.length = 0; for (let i = 0; i < 200; i++) { n.signals.step(.05, R.pos); n.lalin.step(.05, R, 1, 0, 0); } n.lalin.cars = n.lalin.cars.filter(c => Math.abs((c.x - R.pos.x) * A.uz - (c.z - R.pos.z) * A.ux) > 1.6 || (c.x - R.pos.x) * A.ux + (c.z - R.pos.z) * A.uz < 0);
+      const N = Math.round(d * 30); window.dispatchEvent(new KeyboardEvent('keydown', { code: 'ArrowUp', key: 'ArrowUp' })); for (let i = 0; i < N; i++) { R.v = v / 3.6; n.frame(1 / 30, i > N - 4); } window.dispatchEvent(new KeyboardEvent('keyup', { code: 'ArrowUp', key: 'ArrowUp' })); return { basah: jalan = n.setel.v.jalan, laju: (R.v * 3.6).toFixed(0), butir: n.butir?.n }; var jalan; }, [tempat, +kmh, +detik]);
+    console.log(h, JSON.stringify(r)); await p.screenshot({ path: `${out}/laju-${alat}-${tempat}-${h.replace('.', '')}-${grafik}-${jalan}.jpg`, type: 'jpeg', quality: 85 });
+  }
+  await b.close(); srv.close(); process.exit(bad ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

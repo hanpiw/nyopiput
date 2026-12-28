@@ -1,0 +1,370 @@
+{
+  "format": "mojulo-recipe-v1",
+  "written_by": "3.3.0",
+  "ref": "nyo-orang1",
+  "title": "Pejalan kaki pria",
+  "minted_version": "3.3.0",
+  "manifest": {
+    "kind": "workbench",
+    "fields": [
+      {
+        "cells": 64,
+        "tint": "#d9793a",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                0,
+                124
+              ],
+              "radii": [
+                18,
+                11,
+                24
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                0,
+                102
+              ],
+              "radii": [
+                16,
+                11,
+                14
+              ]
+            },
+            "blend": 6
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                17,
+                0,
+                138
+              ],
+              "b": [
+                23,
+                -2,
+                112
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -17,
+                0,
+                138
+              ],
+              "b": [
+                -23,
+                -2,
+                112
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                23,
+                -2,
+                112
+              ],
+              "b": [
+                22,
+                9,
+                92
+              ],
+              "ra": 5,
+              "rb": 4
+            },
+            "blend": 2
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -23,
+                -2,
+                112
+              ],
+              "b": [
+                -22,
+                9,
+                92
+              ],
+              "ra": 5,
+              "rb": 4
+            },
+            "blend": 2
+          }
+        ]
+      },
+      {
+        "cells": 64,
+        "tint": "#394156",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                8,
+                0,
+                92
+              ],
+              "b": [
+                9.5,
+                1,
+                50
+              ],
+              "ra": 9,
+              "rb": 6.6
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -8,
+                0,
+                92
+              ],
+              "b": [
+                -9.5,
+                1,
+                50
+              ],
+              "ra": 9,
+              "rb": 6.6
+            },
+            "blend": 4
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                9.5,
+                1,
+                50
+              ],
+              "b": [
+                10,
+                -1,
+                11
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 2
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -9.5,
+                1,
+                50
+              ],
+              "b": [
+                -10,
+                -1,
+                11
+              ],
+              "ra": 6.4,
+              "rb": 5
+            },
+            "blend": 2
+          }
+        ]
+      },
+      {
+        "cells": 48,
+        "tint": "#a56a45",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "capsule",
+              "a": [
+                0,
+                0,
+                142
+              ],
+              "b": [
+                0,
+                1,
+                154
+              ],
+              "radius": 5.4
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                2,
+                164
+              ],
+              "radii": [
+                8.6,
+                9.6,
+                11.4
+              ]
+            },
+            "blend": 3
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                22,
+                11,
+                88
+              ],
+              "radii": [
+                4,
+                4.4,
+                5.4
+              ]
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                -22,
+                11,
+                88
+              ],
+              "radii": [
+                4,
+                4.4,
+                5.4
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "cells": 56,
+        "tint": "#1c1715",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "ellipsoid",
+              "center": [
+                0,
+                -1.6,
+                168
+              ],
+              "radii": [
+                9.8,
+                10.6,
+                10
+              ]
+            }
+          },
+          {
+            "op": "subtract",
+            "shape": {
+              "kind": "box",
+              "center": [
+                0,
+                12,
+                160
+              ],
+              "size": [
+                30,
+                14,
+                20
+              ],
+              "round": 4
+            },
+            "blend": 2
+          }
+        ]
+      },
+      {
+        "cells": 40,
+        "tint": "#2a2622",
+        "terms": [
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                10,
+                -3,
+                4.6
+              ],
+              "b": [
+                11,
+                13,
+                3.8
+              ],
+              "ra": 4.6,
+              "rb": 3.6
+            }
+          },
+          {
+            "op": "add",
+            "shape": {
+              "kind": "roundCone",
+              "a": [
+                -10,
+                -3,
+                4.6
+              ],
+              "b": [
+                -11,
+                13,
+                3.8
+              ],
+              "ra": 4.6,
+              "rb": 3.6
+            }
+          }
+        ]
+      }
+    ],
+    "units": "cm",
+    "title": "Pejalan kaki pria",
+    "ledger": {
+      "recipe_bytes": 1939,
+      "faces": 22048,
+      "closed": true
+    }
+  }
+}

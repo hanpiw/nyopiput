@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Nyopiput</title>
+<meta name="claude:search" content="Nyopiput, game mengendarai motor 3D di browser. Pemain menjadi kurir Nyoputtt dan menjelajahi jalan asli Kota Bogor dari OpenStreetMap, dengan keyboard atau layar sentuh. Jam, langit, dan keramaian jalan mengikuti waktu asli WIB, dari sepi sampai macet, lengkap dengan lampu merah, tilang, angkot, bus, pejalan kaki, dan pelari. Terima pesanan makanan dan paket, pilih mode Reguler atau Hub, kejar insentif. Permukaan jalan, tembok, daun, dan langit dari foto asli, dengan jalan basah yang memantul, bayangan lembut, dan kabur saat ngebut. Pengaturan grafik rendah, normal, high, dan extreme, volume suara, kendali, dan kamera. Driving game, ojol simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="css/game.css">
+<script src="js/layar.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/","earcut":"https://cdn.jsdelivr.net/npm/earcut@3.0.1/src/earcut.js"}}</script>
+</head>
+<body>
+<svg id="ikon" aria-hidden="true">
+  <symbol id="i-hp" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.4 5h3.2"/><path d="M9.6 12.2l1.8 1.9 3.2-3.9"/></symbol>
+  <symbol id="i-kamera" viewBox="0 0 24 24"><path d="M4.6 7.2h2.9l1.5-2.4h6l1.5 2.4h2.9a2 2 0 0 1 2 2v8.2a2 2 0 0 1-2 2H4.6a2 2 0 0 1-2-2V9.2a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="3.7"/><path d="M18.3 10h.01"/></symbol>
+  <symbol id="i-jalan" viewBox="0 0 24 24"><path d="M8.3 3.5 3.2 20.5M15.7 3.5l5.1 17"/><path d="M12 4v2.6M12 10.2v3.2M12 17v3.5"/></symbol>
+  <symbol id="i-suara" viewBox="0 0 24 24"><path class="isi" d="M3.2 9.4v5.2h3.6l5 4.2V5.2l-5 4.2z"/><path d="M15.3 9a4.3 4.3 0 0 1 0 6M18.2 6.3a8.2 8.2 0 0 1 0 11.4"/></symbol>
+  <symbol id="i-senyap" viewBox="0 0 24 24"><path class="isi" d="M3.2 9.4v5.2h3.6l5 4.2V5.2l-5 4.2z"/><path d="m15.7 9.6 4.9 4.9M20.6 9.6l-4.9 4.9"/></symbol>
+  <symbol id="i-tutup" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></symbol>
+  <symbol id="i-setel" viewBox="0 0 24 24"><path d="M10.2 5.3L10.4 2.8L13.6 2.8L13.8 5.3L15.4 6.0L17.4 4.4L19.6 6.6L18.0 8.6L18.7 10.2L21.2 10.4L21.2 13.6L18.7 13.8L18.0 15.4L19.6 17.4L17.4 19.6L15.4 18.0L13.8 18.7L13.6 21.2L10.4 21.2L10.2 18.7L8.6 18.0L6.6 19.6L4.4 17.4L6.0 15.4L5.3 13.8L2.8 13.6L2.8 10.4L5.3 10.2L6.0 8.6L4.4 6.6L6.6 4.4L8.6 6.0z"/><circle cx="12" cy="12" r="2.9"/></symbol>
+  <symbol id="i-gas" viewBox="0 0 24 24"><path class="isi" d="M10 12.7h9.4a1.5 1.5 0 0 1 1.5 1.5v3.6a1.5 1.5 0 0 1-1.5 1.5H10z"/><path class="isi" d="M7 11.5h3v9H7z"/><path d="M7 16H2.8"/><path class="gores" d="M13 13.3v5.4M15.6 13.3v5.4M18.2 13.3v5.4"/><path d="M7.6 7.8a5.8 5.8 0 0 1 10-1.6"/><path d="M18.3 2.9v3.7h-3.7"/></symbol>
+  <symbol id="i-rem" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="2.6"/><path d="M11 7.9h.01M6.6 10.6h.01M6.6 15.5h.01M11 18.1h.01M15.4 15.5h.01"/><path class="isi" d="M14.2 3.4l1.6-1.1a10.8 10.8 0 0 1 5.6 8.5l-1.9.5-4.1.5a4.7 4.7 0 0 0-2.7-3.7z"/></symbol>
+  <symbol id="i-klakson" viewBox="0 0 24 24"><path class="isi" d="M2.7 10.2h3.9c3.3 0 6-1.6 8.1-4.6v12.8c-2.1-3-4.8-4.6-8.1-4.6H2.7z"/><path d="M7.2 14.2l1 4.3h2.6l-.7-3.4"/><path d="M17.9 9.3a4.3 4.3 0 0 1 0 5.4M20.4 6.9a8 8 0 0 1 0 10.2"/></symbol>
+  <symbol id="i-stang" viewBox="0 0 24 24"><path d="M12 13.6V9.4M12 9.4c-2.5 0-3.6-.9-5-2.4M12 9.4c2.5 0 3.6-.9 5-2.4"/><path class="tebal" d="M7 7 2.8 8.3M17 7l4.2 1.3"/><circle class="isi" cx="12" cy="14.8" r="3.3"/></symbol>
+</svg>
+<canvas id="view" aria-label="Pemandangan game"></canvas>
+
+<div id="hud" hidden>
+  <div id="top">
+    <div id="street"><small id="clock"></small><b id="streetName"></b><span id="streetNote"></span><div id="sig" hidden><i></i><i></i><i></i><b id="sigN"></b></div></div>
+    <div id="task"><b id="tA"></b><span id="tB"></span><small id="tC"></small></div>
+    <div id="offer" role="alertdialog" aria-label="Pesanan baru" hidden><i id="oBar"></i><small id="oKind"></small><b id="oFare"></b><small id="oInfo"></small><span id="oFrom"></span><span id="oTo"></span><div><button id="no">Tolak</button><button id="yes">Terima</button></div></div>
+    <div id="toasts" role="status"></div>
+  </div>
+  <button id="act" hidden></button>
+  <button id="mapBtn" aria-label="Buka peta besar"><canvas id="mini" width="300" height="300"></canvas></button>
+  <div id="tools">
+    <button id="hpBtn" aria-label="Buka HP" title="HP (F)"><svg class="i" aria-hidden="true"><use href="#i-hp"/></svg></button><button id="camBtn" aria-label="Ganti kamera" title="Kamera (C)"><svg class="i" aria-hidden="true"><use href="#i-kamera"/></svg></button><button id="backBtn" aria-label="Kembali ke jalan" title="Kembali ke jalan (R)"><svg class="i" aria-hidden="true"><use href="#i-jalan"/></svg></button><button id="setBtn" aria-label="Pengaturan" title="Pengaturan (P)"><svg class="i" aria-hidden="true"><use href="#i-setel"/></svg></button><button id="muteBtn" aria-label="Suara" aria-pressed="true" title="Suara"><svg class="i" aria-hidden="true"><use href="#i-suara"/></svg></button>
+  </div>
+  <div id="speed"><b id="kmh">0</b><span>km/jam</span></div>
+  <div id="pad" aria-label="Geser untuk belok"><i id="knob"><svg class="i" aria-hidden="true"><use href="#i-stang"/></svg></i></div>
+  <div id="pedals"><button id="horn" aria-label="Klakson"><svg class="i" aria-hidden="true"><use href="#i-klakson"/></svg></button><button id="brake" aria-label="Rem"><svg class="i" aria-hidden="true"><use href="#i-rem"/></svg></button><button id="gas" aria-label="Gas"><svg class="i" aria-hidden="true"><use href="#i-gas"/></svg></button></div>
+</div>
+
+<aside id="phone" aria-label="Aplikasi driver Nyoputtt" hidden></aside>
+
+<section id="setel" role="dialog" aria-label="Pengaturan" hidden></section>
+<small id="fps" hidden></small>
+
+<div id="big" hidden><canvas id="bigMap"></canvas><button id="bigClose" aria-label="Tutup peta"><svg class="i" aria-hidden="true"><use href="#i-tutup"/></svg></button></div>
+
+<main id="start">
+  <h1>Nyopiput</h1>
+  <p id="lede">Terima order, antar sebelum telat, kejar insentif hari ini. Jam dan jalanannya mengikuti waktu asli.</p>
+  <p id="saran" hidden><i></i>Paling enak dimainkan dengan HP miring.</p>
+  <div id="mulai"><button id="go" disabled>Memuat peta</button><button id="goTegak" hidden>Main tegak saja</button><button id="goSetel" hidden><svg class="i" aria-hidden="true"><use href="#i-setel"/></svg>Pengaturan</button></div>
+  <p id="keys"><span class="pc">Keyboard: <b>W A S D</b> atau panah untuk jalan, <b>spasi</b> klakson, <b>E</b> tiba atau antar, <b>F</b> buka HP, <b>Y</b> dan <b>N</b> terima atau tolak, <b>C</b> kamera, <b>M</b> peta, <b>R</b> kembali ke jalan, <b>P</b> pengaturan.</span><span class="hp"><span><svg class="i" aria-hidden="true"><use href="#i-stang"/></svg>geser untuk belok</span><span><svg class="i" aria-hidden="true"><use href="#i-gas"/></svg>gas</span><span><svg class="i" aria-hidden="true"><use href="#i-rem"/></svg>rem</span><span><svg class="i" aria-hidden="true"><use href="#i-klakson"/></svg>klakson</span></span></p>
+</main>
+<p id="credit">Peta © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">kontributor OpenStreetMap</a>, <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture</a>, Microsoft, Google</p>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
