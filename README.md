@@ -2,7 +2,6 @@
 
 Game mengendarai motor 3D di browser. Jadi kurir Nyoputtt, terima order, dan antar lewat jalan asli Kota Bogor. Dibuat dengan Three.js, tanpa download dan tanpa server khusus: semua isinya berkas biasa (HTML, JavaScript, gambar).
 
-Mau langsung dipublikasikan? Buka **TUTORIAL-PUBLIK.md**. Untuk itu tidak perlu berkas ini, cukup `nyopiput-siap-upload.zip`.
 
 ## Menjalankan di komputer
 
@@ -15,17 +14,6 @@ npm run dev
 
 Lalu buka http://localhost:5173. Membuka `index.html` langsung dengan klik dua kali tidak bisa, karena browser melarang modul JavaScript dari berkas lokal.
 
-## Membuat paket siap unggah
-
-```
-npm run paket
-```
-
-Hasilnya folder `publik/`. Isinya game ditambah pustaka three.js dan earcut, jadi tidak mengambil apa pun dari situs lain. Kalau alamatnya sudah pasti, tambahkan supaya gambar sampul muncul saat link dibagikan di WhatsApp:
-
-```
-node tools/paket.mjs https://alamat-kamu.pages.dev
-```
 
 ## Isi folder
 
